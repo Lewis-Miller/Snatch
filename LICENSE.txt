@@ -1,0 +1,22 @@
+Snatch Freeware License
+
+Copyright (c) 2026 Lewis Miller
+Contact: dethbomb@hotmail.com
+
+Permission is hereby granted to any person to download and use the Snatch
+executable (Snatch.exe) and manifest (Snatch.exe.manifest) for personal or
+commercial use, free of charge, subject to the following conditions:
+
+1. No Resale or Repackaging: You may not sell, license, rent, or charge any
+   fee for Snatch, nor redistribute it bundled with adware, installers, or paid
+   software without prior written permission from the author.
+2. Unmodified Distribution: Any redistribution of Snatch must include the
+   unmodified Snatch.exe, Snatch.exe.manifest, and this LICENSE.txt without
+   altering, rebranding, or stripping attribution.
+3. No Reverse Engineering or Source Claims: Source code is not provided under
+   this license. You may not misrepresent the software as your own work.
+4. No Warranty: THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY
+   KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF
+   MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE, AND NONINFRINGEMENT.
+   IN NO EVENT SHALL THE AUTHOR BE LIABLE FOR ANY CLAIM, DAMAGES, OR OTHER
+   LIABILITY ARISING FROM THE USE OF THIS SOFTWARE.
